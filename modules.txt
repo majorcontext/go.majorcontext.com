@@ -1,0 +1,10 @@
+# NAME REPO_URL: go.majorcontext.com/NAME is served from REPO_URL.
+dungeon https://github.com/majorcontext/dungeon
+gatekeeper https://github.com/majorcontext/gatekeeper
+harness https://github.com/majorcontext/harness
+keep https://github.com/majorcontext/keep
+moat https://github.com/majorcontext/moat
+motte https://github.com/majorcontext/motte
+oriel https://github.com/majorcontext/oriel
+tools https://github.com/majorcontext/tools
+ward https://github.com/majorcontext/ward
