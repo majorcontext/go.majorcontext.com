@@ -7,3 +7,7 @@ This repository serves the Go import paths `go.majorcontext.com/NAME`. The `go` 
 `go run .` writes the site to `public`. The workflow `pages` tests it and deploys it to GitHub Pages on each push to `main`.
 
 Every page, and the 404 page, carries the tags. The `go` command asks for the full package path, such as `go.majorcontext.com/motte/internal/x`, which only the 404 page answers.
+
+## License
+
+MIT.
